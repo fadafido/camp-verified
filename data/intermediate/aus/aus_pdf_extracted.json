@@ -1,0 +1,103 @@
+{
+  "programme": "BSBA - Management",
+  "university": "AUS",
+  "total_credits": 123,
+  "blocks": {
+    "general_education": {
+      "credits": 36,
+      "description": "General Education Requirements",
+      "status": "extracted_total_only",
+      "courses": [],
+      "notes": "Total confirmed at 36 credits. Detailed course list could not be confidently extracted due to PDF text flattening. Manual verification needed."
+    },
+    "innovation_entrepreneurship": {
+      "credits": 3,
+      "description": "Innovation and Entrepreneurship Requirement",
+      "status": "confirmed",
+      "courses": [
+        "IEN 301 - Innovation and Entrepreneurship Mindset"
+      ]
+    },
+    "business_core": {
+      "credits": 45,
+      "description": "Core Requirements (Business Core)",
+      "status": "extracted_total_only",
+      "courses": [],
+      "notes": "Total confirmed at 45 credits. Detailed course list could not be confidently extracted. Handbook indicates ~9-10 courses typically in a 45 cr block. Manual verification against PDF page 145-151 needed."
+    },
+    "major_requirements": {
+      "credits": 18,
+      "description": "Management Major Requirements",
+      "status": "fully_extracted",
+      "courses": [
+        [
+          "MGT 301",
+          "Organizational Behavior",
+          3
+        ],
+        [
+          "MGT 302",
+          "Managing Human Resources",
+          3
+        ],
+        [
+          "MGT 305",
+          "International Business",
+          3
+        ],
+        [
+          "MGT 380",
+          "Project Management",
+          3
+        ],
+        [
+          "MGT 403",
+          "Entrepreneurship",
+          3
+        ],
+        [
+          "MGT 497",
+          "Business Internship: Management",
+          0
+        ]
+      ]
+    },
+    "major_electives": {
+      "credits": 12,
+      "description": "Management Major Electives (minimum 12 credits)",
+      "status": "partial",
+      "pool_rule": "Any 300-level or above MGT courses not listed as major requirements",
+      "courses": [],
+      "notes": "Eligible courses are 300+ level MGT courses excluding the 6 major requirement courses. Course descriptions section not fully extracted. See Section \"Course Descriptions\" in the PDF (typically pages 150+) for full MGT course listing."
+    },
+    "free_electives": {
+      "credits": 9,
+      "description": "Free Electives (minimum 9 credits)",
+      "status": "extracted_total_only",
+      "courses": []
+    },
+    "third_year": {
+      "credits": 33,
+      "description": "Proposed Sequence: Third Year",
+      "status": "extracted_totals_only"
+    },
+    "fourth_year": {
+      "credits": 30,
+      "description": "Proposed Sequence: Fourth Year",
+      "status": "extracted_totals_only"
+    }
+  },
+  "extraction_notes": [
+    "\u2713 Block sum (123) matches programme total (123)"
+  ],
+  "verification": {
+    "total_credits": "Found at text offset ~552553: \"a minimum of 123 credit hours\" in BSBA Degree Requirements section"
+  },
+  "block_sum": 123,
+  "block_sum_vs_total": 0,
+  "extraction_completeness": {
+    "fully_extracted": 2,
+    "partial": 2,
+    "total_only": 3
+  }
+}

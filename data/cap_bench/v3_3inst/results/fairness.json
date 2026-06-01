@@ -1,0 +1,311 @@
+{
+  "n_test_samples": 6606,
+  "attributes": {
+    "gpa_band": {
+      "per_group": {
+        "high": {
+          "n": 1841,
+          "NDCG@10": 0.584727,
+          "Recall@10": 0.648651,
+          "HitRatio@10": 0.914177,
+          "violation_rate": 0.0,
+          "graduation_compliance": 0.35325,
+          "pathway_feasibility": 1.0
+        },
+        "low": {
+          "n": 1631,
+          "NDCG@10": 0.593301,
+          "Recall@10": 0.660658,
+          "HitRatio@10": 0.923973,
+          "violation_rate": 0.0,
+          "graduation_compliance": 0.344778,
+          "pathway_feasibility": 1.0
+        },
+        "med": {
+          "n": 3134,
+          "NDCG@10": 0.592446,
+          "Recall@10": 0.656052,
+          "HitRatio@10": 0.921825,
+          "violation_rate": 0.0,
+          "graduation_compliance": 0.350989,
+          "pathway_feasibility": 1.0
+        }
+      },
+      "demographic_parity": {
+        "ndcg10_gap": 0.008574,
+        "ndcg10_ratio": 0.985549,
+        "grad_compliance_gap": 0.008472
+      },
+      "equal_opportunity": {
+        "metric": "HitRatio@10 among graduated students",
+        "per_group": {
+          "high": 0.941791,
+          "low": 0.948,
+          "med": 0.949104
+        },
+        "gap": 0.007313
+      },
+      "max_violation_rate_across_groups": 0.0
+    },
+    "gender": {
+      "per_group": {
+        "F": {
+          "n": 3593,
+          "NDCG@10": 0.583273,
+          "Recall@10": 0.650983,
+          "HitRatio@10": 0.914556,
+          "violation_rate": 0.0,
+          "graduation_compliance": 0.340384,
+          "pathway_feasibility": 1.0
+        },
+        "M": {
+          "n": 3013,
+          "NDCG@10": 0.599131,
+          "Recall@10": 0.660067,
+          "HitRatio@10": 0.926983,
+          "violation_rate": 0.0,
+          "graduation_compliance": 0.361655,
+          "pathway_feasibility": 1.0
+        }
+      },
+      "demographic_parity": {
+        "ndcg10_gap": 0.015858,
+        "ndcg10_ratio": 0.973532,
+        "grad_compliance_gap": 0.021271
+      },
+      "equal_opportunity": {
+        "metric": "HitRatio@10 among graduated students",
+        "per_group": {
+          "F": 0.94053,
+          "M": 0.953865
+        },
+        "gap": 0.013335
+      },
+      "max_violation_rate_across_groups": 0.0
+    },
+    "major_track": {
+      "per_group": {
+        "ai": {
+          "n": 768,
+          "NDCG@10": 0.657792,
+          "Recall@10": 0.782335,
+          "HitRatio@10": 0.963542,
+          "violation_rate": 0.0,
+          "graduation_compliance": 0.309896,
+          "pathway_feasibility": 1.0
+        },
+        "business_analytics": {
+          "n": 695,
+          "NDCG@10": 0.594652,
+          "Recall@10": 0.617002,
+          "HitRatio@10": 0.909353,
+          "violation_rate": 0.0,
+          "graduation_compliance": 0.392326,
+          "pathway_feasibility": 1.0
+        },
+        "cybersecurity": {
+          "n": 688,
+          "NDCG@10": 0.664783,
+          "Recall@10": 0.7664,
+          "HitRatio@10": 0.965116,
+          "violation_rate": 0.0,
+          "graduation_compliance": 0.318314,
+          "pathway_feasibility": 1.0
+        },
+        "general": {
+          "n": 2156,
+          "NDCG@10": 0.579067,
+          "Recall@10": 0.644527,
+          "HitRatio@10": 0.924861,
+          "violation_rate": 0.0,
+          "graduation_compliance": 0.350649,
+          "pathway_feasibility": 1.0
+        },
+        "information_systems": {
+          "n": 812,
+          "NDCG@10": 0.590079,
+          "Recall@10": 0.620608,
+          "HitRatio@10": 0.900246,
+          "violation_rate": 0.0,
+          "graduation_compliance": 0.423645,
+          "pathway_feasibility": 1.0
+        },
+        "policy": {
+          "n": 748,
+          "NDCG@10": 0.533042,
+          "Recall@10": 0.57734,
+          "HitRatio@10": 0.86631,
+          "violation_rate": 0.0,
+          "graduation_compliance": 0.299465,
+          "pathway_feasibility": 1.0
+        },
+        "quantitative": {
+          "n": 739,
+          "NDCG@10": 0.539533,
+          "Recall@10": 0.602774,
+          "HitRatio@10": 0.906631,
+          "violation_rate": 0.0,
+          "graduation_compliance": 0.350474,
+          "pathway_feasibility": 1.0
+        }
+      },
+      "demographic_parity": {
+        "ndcg10_gap": 0.131741,
+        "ndcg10_ratio": 0.801829,
+        "grad_compliance_gap": 0.12418
+      },
+      "equal_opportunity": {
+        "metric": "HitRatio@10 among graduated students",
+        "per_group": {
+          "ai": 0.975862,
+          "business_analytics": 0.94041,
+          "cybersecurity": 0.981238,
+          "general": 0.950543,
+          "information_systems": 0.9328,
+          "policy": 0.889256,
+          "quantitative": 0.958661
+        },
+        "gap": 0.091982
+      },
+      "max_violation_rate_across_groups": 0.0
+    },
+    "cold_start": {
+      "per_group": {
+        "False": {
+          "n": 6546,
+          "NDCG@10": 0.588793,
+          "Recall@10": 0.653593,
+          "HitRatio@10": 0.919951,
+          "violation_rate": 0.0,
+          "graduation_compliance": 0.353295,
+          "pathway_feasibility": 1.0
+        },
+        "True": {
+          "n": 60,
+          "NDCG@10": 0.777361,
+          "Recall@10": 0.8225,
+          "HitRatio@10": 0.95,
+          "violation_rate": 0.0,
+          "graduation_compliance": 0.0,
+          "pathway_feasibility": 1.0
+        }
+      },
+      "demographic_parity": {
+        "ndcg10_gap": 0.188568,
+        "ndcg10_ratio": 0.757425,
+        "grad_compliance_gap": 0.353295
+      },
+      "equal_opportunity": {
+        "metric": "HitRatio@10 among graduated students",
+        "per_group": {
+          "False": 0.946889
+        },
+        "gap": 0.0
+      },
+      "max_violation_rate_across_groups": 0.0
+    },
+    "start_state_type": {
+      "per_group": {
+        "mid_degree": {
+          "n": 1296,
+          "NDCG@10": 0.610455,
+          "Recall@10": 0.67689,
+          "HitRatio@10": 0.925926,
+          "violation_rate": 0.0,
+          "graduation_compliance": 0.364712,
+          "pathway_feasibility": 1.0
+        },
+        "new": {
+          "n": 3971,
+          "NDCG@10": 0.603175,
+          "Recall@10": 0.669852,
+          "HitRatio@10": 0.9242,
+          "violation_rate": 0.0,
+          "graduation_compliance": 0.36137,
+          "pathway_feasibility": 1.0
+        },
+        "returning": {
+          "n": 298,
+          "NDCG@10": 0.603239,
+          "Recall@10": 0.679474,
+          "HitRatio@10": 0.932886,
+          "violation_rate": 0.0,
+          "graduation_compliance": 0.365772,
+          "pathway_feasibility": 1.0
+        },
+        "transfer": {
+          "n": 1041,
+          "NDCG@10": 0.513696,
+          "Recall@10": 0.56489,
+          "HitRatio@10": 0.894332,
+          "violation_rate": 0.0,
+          "graduation_compliance": 0.284342,
+          "pathway_feasibility": 1.0
+        }
+      },
+      "demographic_parity": {
+        "ndcg10_gap": 0.096759,
+        "ndcg10_ratio": 0.841497,
+        "grad_compliance_gap": 0.08143
+      },
+      "equal_opportunity": {
+        "metric": "HitRatio@10 among graduated students",
+        "per_group": {
+          "mid_degree": 0.952906,
+          "new": 0.953631,
+          "returning": 0.961538,
+          "transfer": 0.913734
+        },
+        "gap": 0.047804
+      },
+      "max_violation_rate_across_groups": 0.0
+    },
+    "university": {
+      "per_group": {
+        "aus": {
+          "n": 2137,
+          "NDCG@10": 0.590394,
+          "Recall@10": 0.61357,
+          "HitRatio@10": 0.910622,
+          "violation_rate": 0.0,
+          "graduation_compliance": 0.397286,
+          "pathway_feasibility": 1.0
+        },
+        "khalifa": {
+          "n": 2204,
+          "NDCG@10": 0.652293,
+          "Recall@10": 0.76712,
+          "HitRatio@10": 0.960073,
+          "violation_rate": 0.0,
+          "graduation_compliance": 0.317604,
+          "pathway_feasibility": 1.0
+        },
+        "unc": {
+          "n": 2265,
+          "NDCG@10": 0.530489,
+          "Recall@10": 0.585357,
+          "HitRatio@10": 0.890508,
+          "violation_rate": 0.0,
+          "graduation_compliance": 0.33716,
+          "pathway_feasibility": 1.0
+        }
+      },
+      "demographic_parity": {
+        "ndcg10_gap": 0.121804,
+        "ndcg10_ratio": 0.813268,
+        "grad_compliance_gap": 0.079682
+      },
+      "equal_opportunity": {
+        "metric": "HitRatio@10 among graduated students",
+        "per_group": {
+          "aus": 0.941562,
+          "khalifa": 0.97398,
+          "unc": 0.924911
+        },
+        "gap": 0.049069
+      },
+      "max_violation_rate_across_groups": 0.0
+    }
+  },
+  "violation_rate_zero_in_every_subgroup": true
+}

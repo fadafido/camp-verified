@@ -1,0 +1,723 @@
+{
+  "institution": "khalifa",
+  "programme": "Bachelor of Science in Computer Science",
+  "field": "Computer Science",
+  "source_url": "https://ku-ae.smartcatalogiq.com/en/2024-2025/undergraduate-catalog/college-of-computing-and-mathematical-sciences/department-of-computer-science/bachelor-of-science-in-computer-science/bachelor-of-science-in-computer-science-requirements",
+  "total_credit_hours_candidates": [
+    130
+  ],
+  "referenced_course_codes": [
+    "CCEN 356",
+    "CCEN 446",
+    "CCEN 448",
+    "CCEN 481",
+    "CHEM 115",
+    "COSC 101",
+    "COSC 201",
+    "COSC 230",
+    "COSC 301",
+    "COSC 310",
+    "COSC 312",
+    "COSC 320",
+    "COSC 330",
+    "COSC 333",
+    "COSC 336",
+    "COSC 340",
+    "COSC 354",
+    "COSC 377",
+    "COSC 399",
+    "COSC 401",
+    "COSC 410",
+    "COSC 412",
+    "COSC 430",
+    "COSC 432",
+    "COSC 434",
+    "COSC 435",
+    "COSC 436",
+    "COSC 438",
+    "COSC 440",
+    "COSC 442",
+    "COSC 444",
+    "COSC 449",
+    "COSC 452",
+    "COSC 454",
+    "COSC 456",
+    "COSC 460",
+    "COSC 462",
+    "COSC 464",
+    "COSC 477",
+    "COSC 497",
+    "COSC 498",
+    "MATH 111",
+    "MATH 112",
+    "MATH 204",
+    "MATH 214",
+    "MATH 232",
+    "MATH 234",
+    "MATH 243",
+    "PHYS 121"
+  ],
+  "requirement_tables": [
+    {
+      "heading": "Program Learning Outcomes",
+      "rows": [
+        {
+          "cells": [
+            "(1)",
+            "Analyze a complex computing problem and apply principles of computing and other relevant disciplines to identify solutions."
+          ],
+          "codes": []
+        },
+        {
+          "cells": [
+            "(2)",
+            "Design, implement, and evaluate a computing-based solution to meet a given set of computing requirements in the context of computer science."
+          ],
+          "codes": []
+        },
+        {
+          "cells": [
+            "(3)",
+            "Communicate effectively in a variety of professional contexts."
+          ],
+          "codes": []
+        },
+        {
+          "cells": [
+            "(4)",
+            "Recognize professional responsibilities and make informed judgments in computing practice based on legal and ethical principles."
+          ],
+          "codes": []
+        },
+        {
+          "cells": [
+            "(5)",
+            "Function effectively as a member or leader of a team engaged in activities appropriate to computer science."
+          ],
+          "codes": []
+        },
+        {
+          "cells": [
+            "(6)",
+            "Apply computer science theory and software development fundamentals to produce computing-based solutions."
+          ],
+          "codes": []
+        }
+      ]
+    },
+    {
+      "heading": "Additional Math/Sciences Requirements (15 credits)",
+      "rows": [
+        {
+          "cells": [
+            "MATH 204",
+            "Linear Algebra",
+            "3"
+          ],
+          "codes": [
+            "MATH 204"
+          ]
+        },
+        {
+          "cells": [
+            "MATH 214",
+            "Mathematical and Statistical Software",
+            "3"
+          ],
+          "codes": [
+            "MATH 214"
+          ]
+        },
+        {
+          "cells": [
+            "MATH 232",
+            "Engineering Mathematics",
+            "3"
+          ],
+          "codes": [
+            "MATH 232"
+          ]
+        },
+        {
+          "cells": [
+            "MATH 234",
+            "Discrete Mathematics",
+            "3"
+          ],
+          "codes": [
+            "MATH 234"
+          ]
+        },
+        {
+          "cells": [
+            "MATH 243",
+            "Probability and Statistical Inference",
+            "3"
+          ],
+          "codes": [
+            "MATH 243"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Computer Science Core Requirements",
+      "rows": [
+        {
+          "cells": [
+            "COSC 101",
+            "Foundations of Computer Science",
+            "3"
+          ],
+          "codes": [
+            "COSC 101"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 201",
+            "Computer Systems Organization",
+            "3"
+          ],
+          "codes": [
+            "COSC 201"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 301",
+            "Automata, Computability, and Complexity",
+            "3"
+          ],
+          "codes": [
+            "COSC 301"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 310",
+            "Data Structures",
+            "3"
+          ],
+          "codes": [
+            "COSC 310"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 312",
+            "Design and Analysis of Algorithms",
+            "3"
+          ],
+          "codes": [
+            "COSC 312"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 320",
+            "Principles of Programming Languages",
+            "3"
+          ],
+          "codes": [
+            "COSC 320"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 330",
+            "Introduction to Artificial Intelligence",
+            "3"
+          ],
+          "codes": [
+            "COSC 330"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 340",
+            "Introduction to Computer Security",
+            "3"
+          ],
+          "codes": [
+            "COSC 340"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 497",
+            "Senior Design Project I",
+            "3"
+          ],
+          "codes": [
+            "COSC 497"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 498",
+            "Senior Design Project II",
+            "3"
+          ],
+          "codes": [
+            "COSC 498"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 230",
+            "Object-Oriented Programming",
+            "4"
+          ],
+          "codes": [
+            "COSC 230"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 354",
+            "Operating Systems",
+            "3"
+          ],
+          "codes": [
+            "COSC 354"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 336",
+            "Introduction to Software Engineering",
+            "3"
+          ],
+          "codes": [
+            "COSC 336"
+          ]
+        },
+        {
+          "cells": [
+            "CCEN 356",
+            "Computer Networks",
+            "4"
+          ],
+          "codes": [
+            "CCEN 356"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 399",
+            "Computer Science Internship",
+            "1"
+          ],
+          "codes": [
+            "COSC 399"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 399",
+            "Computer Science Internship",
+            "1"
+          ],
+          "codes": [
+            "COSC 399"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 444",
+            "Database Systems",
+            "3"
+          ],
+          "codes": [
+            "COSC 444"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 354",
+            "Operating Systems",
+            "3"
+          ],
+          "codes": [
+            "COSC 354"
+          ]
+        },
+        {
+          "cells": [
+            "Total Credit Hours:",
+            "52-54"
+          ],
+          "codes": []
+        }
+      ]
+    },
+    {
+      "heading": "Computer Science Technical Electives (18 credits)",
+      "rows": [
+        {
+          "cells": [
+            "COSC 401",
+            "Computational Social Science",
+            "3"
+          ],
+          "codes": [
+            "COSC 401"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 410",
+            "Parallel and Distributed Computing",
+            "3"
+          ],
+          "codes": [
+            "COSC 410"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 412",
+            "Numerical Computing",
+            "3"
+          ],
+          "codes": [
+            "COSC 412"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 430",
+            "Data Analytics",
+            "3"
+          ],
+          "codes": [
+            "COSC 430"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 432",
+            "Algorithmic Robotics",
+            "3"
+          ],
+          "codes": [
+            "COSC 432"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 434",
+            "Introduction to Machine Learning",
+            "3"
+          ],
+          "codes": [
+            "COSC 434"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 435",
+            "Introduction to AI/ML for Cybersecurity",
+            "3"
+          ],
+          "codes": [
+            "COSC 435"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 440",
+            "Digital Forensics",
+            "3"
+          ],
+          "codes": [
+            "COSC 440"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 442",
+            "Applied Cryptography",
+            "3"
+          ],
+          "codes": [
+            "COSC 442"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 452",
+            "Human-Computer Interaction",
+            "3"
+          ],
+          "codes": [
+            "COSC 452"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 454",
+            "Computer Graphics",
+            "3"
+          ],
+          "codes": [
+            "COSC 454"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 460",
+            "Bioinformatics and Genomic Data Science",
+            "3"
+          ],
+          "codes": [
+            "COSC 460"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 462",
+            "Mobile and Web Applications Development",
+            "3"
+          ],
+          "codes": [
+            "COSC 462"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 464",
+            "Natural Language Processing",
+            "3"
+          ],
+          "codes": [
+            "COSC 464"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 377",
+            "Undergraduate Research",
+            "3"
+          ],
+          "codes": [
+            "COSC 377"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 477",
+            "Undergraduate Research",
+            "3"
+          ],
+          "codes": [
+            "COSC 477"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 436",
+            "Software Testing and Quality Assurance",
+            "3"
+          ],
+          "codes": [
+            "COSC 436"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 333",
+            "System Analysis & Software Design",
+            "3"
+          ],
+          "codes": [
+            "COSC 333"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 435",
+            "Introduction to AI/ML for Cybersecurity",
+            "3"
+          ],
+          "codes": [
+            "COSC 435"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 438",
+            "Software Architecture",
+            "3"
+          ],
+          "codes": [
+            "COSC 438"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 449",
+            "iOS App Development",
+            "3"
+          ],
+          "codes": [
+            "COSC 449"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 456",
+            "Image Processing and Analysis",
+            "3"
+          ],
+          "codes": [
+            "COSC 456"
+          ]
+        },
+        {
+          "cells": [
+            "CCEN 448",
+            "Cloud Infrastructure and Services",
+            "3"
+          ],
+          "codes": [
+            "CCEN 448"
+          ]
+        },
+        {
+          "cells": [
+            "CCEN 446",
+            "Network Security",
+            "3"
+          ],
+          "codes": [
+            "CCEN 446"
+          ]
+        },
+        {
+          "cells": [
+            "CCEN 481",
+            "Wireless Sensor Networks and Internet of Things",
+            "3"
+          ],
+          "codes": [
+            "CCEN 481"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Computer Science Concentrations (Optional)",
+      "rows": []
+    },
+    {
+      "heading": "Artificial Intelligence Concentration",
+      "rows": [
+        {
+          "cells": [
+            "COSC 330",
+            "Introduction to Artificial Intelligence",
+            "3"
+          ],
+          "codes": [
+            "COSC 330"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 430",
+            "Data Analytics",
+            "3"
+          ],
+          "codes": [
+            "COSC 430"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 434",
+            "Introduction to Machine Learning",
+            "3"
+          ],
+          "codes": [
+            "COSC 434"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 432",
+            "Algorithmic Robotics",
+            "3"
+          ],
+          "codes": [
+            "COSC 432"
+          ]
+        },
+        {
+          "cells": [
+            "COSC XXX",
+            "Artificial Intelligence Elective",
+            "3"
+          ],
+          "codes": []
+        }
+      ]
+    },
+    {
+      "heading": "Cyber Security Concentration",
+      "rows": [
+        {
+          "cells": [
+            "COSC 340",
+            "Introduction to Computer Security",
+            "3"
+          ],
+          "codes": [
+            "COSC 340"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 435",
+            "Introduction to AI/ML for Cybersecurity",
+            "3"
+          ],
+          "codes": [
+            "COSC 435"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 440",
+            "Digital Forensics",
+            "3"
+          ],
+          "codes": [
+            "COSC 440"
+          ]
+        },
+        {
+          "cells": [
+            "COSC 442",
+            "Applied Cryptography",
+            "3"
+          ],
+          "codes": [
+            "COSC 442"
+          ]
+        },
+        {
+          "cells": [
+            "CCEN 446",
+            "Network Security",
+            "3"
+          ],
+          "codes": [
+            "CCEN 446"
+          ]
+        }
+      ]
+    }
+  ]
+}

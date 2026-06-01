@@ -1,0 +1,15 @@
+{
+  "nodes": {
+    "course": 262,
+    "student": 3150
+  },
+  "edges": {
+    "course__prereq_of__course": 371,
+    "student__took__course": 121888,
+    "course__taken_by__student": 121888,
+    "course__similar_to__course": 3960
+  },
+  "course_feature_dim": 30,
+  "student_feature_dim": 11,
+  "similarity_jaccard_threshold": 0.5
+}

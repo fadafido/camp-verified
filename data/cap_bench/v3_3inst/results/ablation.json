@@ -1,0 +1,53 @@
+{
+  "n_test_samples": 6606,
+  "variant_timesteps": 100000,
+  "full_timesteps": 200000,
+  "note": "Retrained variants (no-planning/no-imitation/no-GNN) use 100k steps/institution (vs 200k for CAMP-full) for the CPU budget; directional effects are robust. CAMP-no-mask removes the eligibility mask at inference on the finalised policy (isolates the mask's role; retraining without the mask is prohibitively slow as episodes never terminate).",
+  "variants": [
+    {
+      "variant": "CAMP-full",
+      "NDCG@10": 0.590506,
+      "Recall@10": 0.655127,
+      "f1_micro": 0.333628,
+      "prereq_violation_rate_topk": 0.0,
+      "graduation_compliance": 0.350086,
+      "pathway_feasibility": 1.0
+    },
+    {
+      "variant": "CAMP-no-mask",
+      "NDCG@10": 0.309129,
+      "Recall@10": 0.311709,
+      "f1_micro": 0.216931,
+      "prereq_violation_rate_topk": 0.413967,
+      "graduation_compliance": 0.260268,
+      "pathway_feasibility": 0.586048
+    },
+    {
+      "variant": "CAMP-no-planning",
+      "NDCG@10": 0.569039,
+      "Recall@10": 0.629284,
+      "f1_micro": 0.320996,
+      "prereq_violation_rate_topk": 0.0,
+      "graduation_compliance": 0.297911,
+      "pathway_feasibility": 1.0
+    },
+    {
+      "variant": "CAMP-no-imitation",
+      "NDCG@10": 0.382688,
+      "Recall@10": 0.491583,
+      "f1_micro": 0.264333,
+      "prereq_violation_rate_topk": 0.0,
+      "graduation_compliance": 0.328842,
+      "pathway_feasibility": 1.0
+    },
+    {
+      "variant": "CAMP-no-GNN",
+      "NDCG@10": 0.552325,
+      "Recall@10": 0.628959,
+      "f1_micro": 0.32286,
+      "prereq_violation_rate_topk": 0.0,
+      "graduation_compliance": 0.366535,
+      "pathway_feasibility": 1.0
+    }
+  ]
+}

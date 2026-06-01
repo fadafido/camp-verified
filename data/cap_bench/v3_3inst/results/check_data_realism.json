@@ -1,0 +1,63 @@
+{
+  "description": "Failure/repeat realism audit over all committed synthetic transcripts.",
+  "n_students": 4500,
+  "item1_fail_rate_by_gpa_band": {
+    "low": 0.100237,
+    "med": 0.033698,
+    "high": 0.009694
+  },
+  "item1_overall_fail_rate": 0.044861,
+  "item1_total_attempts": 180022,
+  "item2_n_failed_attempts": 8076,
+  "item2_repeat_gap_distribution": {
+    "repeated_within_1_term": 0.555597,
+    "repeated_within_2_terms": 0.063026,
+    "repeated_3plus_terms": 0.122338,
+    "never_repeated": 0.259039
+  },
+  "item2_fraction_ever_repeated": 0.740961,
+  "item3_failed_never_repeated_required": 170,
+  "item3_failed_never_repeated_elective": 1922,
+  "item3_graduates_with_unrepeated_required_failure": {
+    "count": 0,
+    "student_ids": []
+  },
+  "item4_gpa_trajectory": {
+    "n_students_with_failure_and_followup": 2856,
+    "mean_term_gpa_through_first_failure": 2.5905,
+    "mean_term_gpa_after_first_failure": 2.7702
+  },
+  "item5_sanity_crosscheck": {
+    "recomputed_graduation_rate": 0.7411,
+    "committed_graduation_rate": 0.7411,
+    "graduation_rate_matches": true,
+    "recomputed_mean_terms_to_graduate": 10.7766,
+    "committed_mean_terms_to_graduate": 10.7766,
+    "mean_terms_matches": true,
+    "per_institution": {
+      "khalifa": {
+        "recomputed_graduation_rate": 0.7273,
+        "committed_graduation_rate": 0.7273,
+        "recomputed_mean_terms": 10.9423,
+        "committed_mean_terms": 10.9423,
+        "match": true
+      },
+      "aus": {
+        "recomputed_graduation_rate": 0.7373,
+        "committed_graduation_rate": 0.7373,
+        "recomputed_mean_terms": 10.7043,
+        "committed_mean_terms": 10.7043,
+        "match": true
+      },
+      "unc": {
+        "recomputed_graduation_rate": 0.7587,
+        "committed_graduation_rate": 0.7587,
+        "recomputed_mean_terms": 10.688,
+        "committed_mean_terms": 10.688,
+        "match": true
+      }
+    }
+  },
+  "verdict": "REALISTIC. Of 8076 failed attempts, 74.1% are ever repeated (61.9% within two terms; 25.9% never). No graduate has an unrepeated REQUIRED-course failure (n=0), so the graduation check is internally consistent. Mean term-GPA moves 2.5905->2.7702 across a student's first failure (stable/recovering), consistent with realistic repeat-and-recover behaviour. Note: the population pass rate is high by design, so failures are relatively rare; un-repeated ELECTIVE failures are expected and benign (any other elective satisfies the credit minimum).",
+  "realistic": true
+}

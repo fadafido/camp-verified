@@ -1,0 +1,133 @@
+{
+  "experiment": "CAMP with a stronger (deeper+wider) GraphSAGE encoder \u2014 ablation-style",
+  "framing": "CAMP variant (encoder swap); NOT a new baseline or headline claim",
+  "n_test_samples": 6606,
+  "budget_timesteps_per_institution": 100000,
+  "comparator_note": "Matched-budget comparator = CAMP-full trained at 100k/seed42/64-d IN THIS RUN. The 200k finalised CAMP (NDCG@10 0.591) is NOT the comparator. Phase D 5-seed 100k CAMP-full mean 0.568 +/- 0.008 corroborates the comparator scale.",
+  "stronger_encoder": {
+    "architecture": "3-layer heterogeneous GraphSAGE, 128-d (deeper+wider)",
+    "final_val_auc": 0.977457,
+    "committed_encoder_val_auc": 0.976733,
+    "best_epoch": 99,
+    "epochs_trained": 100,
+    "embedding_dim": 128,
+    "n_layers": 3
+  },
+  "arms": {
+    "camp_full_64d_100k": {
+      "metrics": {
+        "NDCG@10": 0.573808,
+        "Recall@10": 0.658613,
+        "f1_micro": 0.335863,
+        "roc_auc_micro": 0.838104,
+        "prereq_violation_rate_topk": 0.0,
+        "pathway_feasibility": 1.0,
+        "graduation_compliance": 0.347563,
+        "ndcg10_by_university": {
+          "aus": 0.583357,
+          "khalifa": 0.635606,
+          "unc": 0.504665
+        }
+      },
+      "training": {
+        "khalifa": {
+          "institution": "khalifa",
+          "total_timesteps": 100000,
+          "final_eval_reward": 56.590663273926545,
+          "first_quartile_eval_reward": 48.0732,
+          "last_quartile_eval_reward": 56.5907,
+          "converged": true,
+          "mean_planning_reward": 41.4407,
+          "mean_imitation_reward": 15.15,
+          "w_plan": 1.0,
+          "w_imit": 12.0,
+          "seed": 42
+        },
+        "aus": {
+          "institution": "aus",
+          "total_timesteps": 100000,
+          "final_eval_reward": 55.075940744403205,
+          "first_quartile_eval_reward": 43.3097,
+          "last_quartile_eval_reward": 55.0759,
+          "converged": true,
+          "mean_planning_reward": 43.8259,
+          "mean_imitation_reward": 11.25,
+          "w_plan": 1.0,
+          "w_imit": 12.0,
+          "seed": 42
+        },
+        "unc": {
+          "institution": "unc",
+          "total_timesteps": 100000,
+          "final_eval_reward": 49.501785708297305,
+          "first_quartile_eval_reward": 37.5116,
+          "last_quartile_eval_reward": 49.5018,
+          "converged": true,
+          "mean_planning_reward": 41.2518,
+          "mean_imitation_reward": 8.25,
+          "w_plan": 1.0,
+          "w_imit": 12.0,
+          "seed": 42
+        }
+      }
+    },
+    "camp_strong_128d_100k": {
+      "metrics": {
+        "NDCG@10": 0.56669,
+        "Recall@10": 0.640529,
+        "f1_micro": 0.327057,
+        "roc_auc_micro": 0.828686,
+        "prereq_violation_rate_topk": 0.0,
+        "pathway_feasibility": 1.0,
+        "graduation_compliance": 0.346755,
+        "ndcg10_by_university": {
+          "aus": 0.542022,
+          "khalifa": 0.633114,
+          "unc": 0.525327
+        }
+      },
+      "training": {
+        "khalifa": {
+          "institution": "khalifa",
+          "total_timesteps": 100000,
+          "final_eval_reward": 57.40147960028943,
+          "first_quartile_eval_reward": 47.8215,
+          "last_quartile_eval_reward": 57.4015,
+          "converged": true,
+          "mean_planning_reward": 41.3515,
+          "mean_imitation_reward": 16.05,
+          "w_plan": 1.0,
+          "w_imit": 12.0,
+          "seed": 42
+        },
+        "aus": {
+          "institution": "aus",
+          "total_timesteps": 100000,
+          "final_eval_reward": 52.988092312799495,
+          "first_quartile_eval_reward": 34.2799,
+          "last_quartile_eval_reward": 52.9881,
+          "converged": true,
+          "mean_planning_reward": 43.0881,
+          "mean_imitation_reward": 9.9,
+          "w_plan": 1.0,
+          "w_imit": 12.0,
+          "seed": 42
+        },
+        "unc": {
+          "institution": "unc",
+          "total_timesteps": 100000,
+          "final_eval_reward": 49.41492856577171,
+          "first_quartile_eval_reward": 37.5949,
+          "last_quartile_eval_reward": 49.4149,
+          "converged": true,
+          "mean_planning_reward": 41.6149,
+          "mean_imitation_reward": 7.8,
+          "w_plan": 1.0,
+          "w_imit": 12.0,
+          "seed": 42
+        }
+      }
+    }
+  },
+  "ndcg10_delta_strong_minus_full": -0.007118
+}

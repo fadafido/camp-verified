@@ -1,0 +1,594 @@
+[
+  {
+    "course_id": "UNC_COMP_110",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 2,
+    "level": 100,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_COMP_116",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 2,
+    "level": 100,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_COMP_283",
+    "centrality": 4,
+    "blocking_factor": 0,
+    "delay_factor": 4,
+    "level": 200,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_100",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 1,
+    "level": 100,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_101",
+    "centrality": 45,
+    "blocking_factor": 5,
+    "delay_factor": 5,
+    "level": 100,
+    "credits": 4
+  },
+  {
+    "course_id": "UNC_ECON_111",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 1,
+    "level": 100,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_125",
+    "centrality": 8,
+    "blocking_factor": 7,
+    "delay_factor": 4,
+    "level": 100,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_193",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 3,
+    "level": 100,
+    "credits": 1
+  },
+  {
+    "course_id": "UNC_ECON_290",
+    "centrality": 7,
+    "blocking_factor": 7,
+    "delay_factor": 4,
+    "level": 200,
+    "credits": 1
+  },
+  {
+    "course_id": "UNC_ECON_291",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 2,
+    "level": 200,
+    "credits": 1
+  },
+  {
+    "course_id": "UNC_ECON_292",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 3,
+    "level": 200,
+    "credits": 1
+  },
+  {
+    "course_id": "UNC_ECON_293",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 2,
+    "level": 200,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_310",
+    "centrality": 4,
+    "blocking_factor": 0,
+    "delay_factor": 3,
+    "level": 300,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_320",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 4,
+    "level": 300,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_325",
+    "centrality": 7,
+    "blocking_factor": 3,
+    "delay_factor": 4,
+    "level": 300,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_326",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 4,
+    "level": 300,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_327",
+    "centrality": 1,
+    "blocking_factor": 0,
+    "delay_factor": 4,
+    "level": 300,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_328",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 3,
+    "level": 300,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_330",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 4,
+    "level": 300,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_345",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 3,
+    "level": 300,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_360",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 4,
+    "level": 300,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_362",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 2,
+    "level": 300,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_370",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 2,
+    "level": 300,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_380",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 3,
+    "level": 300,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_384",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 4,
+    "level": 300,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_390",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 4,
+    "level": 300,
+    "credits": 1
+  },
+  {
+    "course_id": "UNC_ECON_393",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 3,
+    "level": 300,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_394",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 4,
+    "level": 300,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_395",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 4,
+    "level": 300,
+    "credits": 1
+  },
+  {
+    "course_id": "UNC_ECON_396",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 3,
+    "level": 300,
+    "credits": 1
+  },
+  {
+    "course_id": "UNC_ECON_400",
+    "centrality": 29,
+    "blocking_factor": 0,
+    "delay_factor": 4,
+    "level": 400,
+    "credits": 4
+  },
+  {
+    "course_id": "UNC_ECON_410",
+    "centrality": 37,
+    "blocking_factor": 6,
+    "delay_factor": 5,
+    "level": 400,
+    "credits": 4
+  },
+  {
+    "course_id": "UNC_ECON_411",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 3,
+    "level": 400,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_415",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 3,
+    "level": 400,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_416",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 3,
+    "level": 400,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_420",
+    "centrality": 3,
+    "blocking_factor": 0,
+    "delay_factor": 5,
+    "level": 400,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_423",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 4,
+    "level": 400,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_425",
+    "centrality": 1,
+    "blocking_factor": 0,
+    "delay_factor": 5,
+    "level": 400,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_434",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 3,
+    "level": 400,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_436",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 3,
+    "level": 400,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_440",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 3,
+    "level": 400,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_445",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 3,
+    "level": 400,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_450",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 3,
+    "level": 400,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_452",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 3,
+    "level": 400,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_455",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 3,
+    "level": 400,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_460",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 3,
+    "level": 400,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_461",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 3,
+    "level": 400,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_465",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 3,
+    "level": 400,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_468",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 3,
+    "level": 400,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_469",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 3,
+    "level": 400,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_470",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 3,
+    "level": 400,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_480",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 3,
+    "level": 400,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_485",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 3,
+    "level": 400,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_486",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 3,
+    "level": 400,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_487",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 3,
+    "level": 400,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_490",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 3,
+    "level": 400,
+    "credits": 1
+  },
+  {
+    "course_id": "UNC_ECON_493",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 5,
+    "level": 400,
+    "credits": 1
+  },
+  {
+    "course_id": "UNC_ECON_495",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 3,
+    "level": 400,
+    "credits": 1
+  },
+  {
+    "course_id": "UNC_ECON_496",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 3,
+    "level": 400,
+    "credits": 1
+  },
+  {
+    "course_id": "UNC_ECON_54",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 1,
+    "level": 0,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_55",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 1,
+    "level": 0,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_56",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 1,
+    "level": 0,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_57H",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 1,
+    "level": 0,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_58",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 1,
+    "level": 0,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_ECON_89",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 1,
+    "level": 0,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_MATH_231",
+    "centrality": 50,
+    "blocking_factor": 11,
+    "delay_factor": 5,
+    "level": 200,
+    "credits": 4
+  },
+  {
+    "course_id": "UNC_MATH_232",
+    "centrality": 7,
+    "blocking_factor": 1,
+    "delay_factor": 5,
+    "level": 200,
+    "credits": 4
+  },
+  {
+    "course_id": "UNC_MATH_233",
+    "centrality": 2,
+    "blocking_factor": 0,
+    "delay_factor": 4,
+    "level": 200,
+    "credits": 4
+  },
+  {
+    "course_id": "UNC_MATH_235",
+    "centrality": 2,
+    "blocking_factor": 0,
+    "delay_factor": 4,
+    "level": 200,
+    "credits": 4
+  },
+  {
+    "course_id": "UNC_MATH_347",
+    "centrality": 1,
+    "blocking_factor": 0,
+    "delay_factor": 5,
+    "level": 300,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_MATH_381",
+    "centrality": 4,
+    "blocking_factor": 0,
+    "delay_factor": 5,
+    "level": 300,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_STOR_415",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 5,
+    "level": 400,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_STOR_435",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 4,
+    "level": 400,
+    "credits": 3
+  },
+  {
+    "course_id": "UNC_STOR_535",
+    "centrality": 0,
+    "blocking_factor": 0,
+    "delay_factor": 4,
+    "level": 500,
+    "credits": 3
+  }
+]

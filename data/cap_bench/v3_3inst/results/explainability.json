@@ -1,0 +1,248 @@
+{
+  "feature_importance_method": "permutation importance (fraction of decisions whose top recommendation changes when a feature group is shuffled); SHAP substituted as it is awkward on a masked policy.",
+  "feature_importance_per_institution": {
+    "khalifa": {
+      "gnn_embedding": 0.052,
+      "completed_courses": 0.716,
+      "term_index": 0.016,
+      "gpa": 0.012,
+      "remaining_requirements": 0.008,
+      "credits_completed": 0.016
+    },
+    "aus": {
+      "gnn_embedding": 0.108,
+      "completed_courses": 0.744,
+      "term_index": 0.02,
+      "gpa": 0.0,
+      "remaining_requirements": 0.012,
+      "credits_completed": 0.016
+    },
+    "unc": {
+      "gnn_embedding": 0.06,
+      "completed_courses": 0.756,
+      "term_index": 0.024,
+      "gpa": 0.008,
+      "remaining_requirements": 0.004,
+      "credits_completed": 0.016
+    }
+  },
+  "feature_importance_overall": {
+    "gnn_embedding": 0.0733,
+    "completed_courses": 0.7387,
+    "term_index": 0.02,
+    "gpa": 0.0067,
+    "remaining_requirements": 0.008,
+    "credits_completed": 0.016
+  },
+  "top5_features": [
+    {
+      "feature": "completed_courses",
+      "importance": 0.7387
+    },
+    {
+      "feature": "gnn_embedding",
+      "importance": 0.0733
+    },
+    {
+      "feature": "term_index",
+      "importance": 0.02
+    },
+    {
+      "feature": "credits_completed",
+      "importance": 0.016
+    },
+    {
+      "feature": "remaining_requirements",
+      "importance": 0.008
+    }
+  ],
+  "n_case_studies": 3,
+  "case_studies": [
+    {
+      "student_id": "S_KHALIFA_00001",
+      "university": "khalifa",
+      "term_index": 1,
+      "profile": {
+        "start_state_type": "new",
+        "major_track": "ai",
+        "gpa_band": "med",
+        "cold_start": false
+      },
+      "n_passed": 4,
+      "recommended_next_term": [
+        "KHAL_COSC_230",
+        "KHAL_COSC_101",
+        "KHAL_MATH_112",
+        "KHAL_PHYS_121",
+        "KHAL_COSC_202"
+      ],
+      "actual_next_term": [
+        "KHAL_MATH_112",
+        "KHAL_COSC_202",
+        "KHAL_PHYS_121",
+        "KHAL_COSC_101",
+        "KHAL_COSC_230"
+      ],
+      "top_recommendation": "KHAL_COSC_230",
+      "graph_path_for_top": {
+        "course": "KHAL_COSC_230",
+        "prerequisites": [
+          "KHAL_COSC_114"
+        ],
+        "prerequisites_satisfied_by_history": [
+          "KHAL_COSC_114"
+        ],
+        "unlocks_downstream": [
+          "KHAL_COSC_310",
+          "KHAL_COSC_330",
+          "KHAL_COSC_336",
+          "KHAL_COSC_354",
+          "KHAL_COSC_449",
+          "KHAL_COSC_456",
+          "KHAL_COSC_377",
+          "KHAL_COSC_391"
+        ],
+        "centrality": 33,
+        "blocking_factor": 20
+      },
+      "masked_out_examples": [
+        {
+          "course": "KHAL_CCEN_356",
+          "blocked_reason": "unmet prerequisite",
+          "needs_one_of": [
+            "KHAL_COSC_201"
+          ]
+        },
+        {
+          "course": "KHAL_CCEN_446",
+          "blocked_reason": "unmet prerequisite",
+          "needs_one_of": [
+            "KHAL_CCEN_356"
+          ]
+        }
+      ]
+    },
+    {
+      "student_id": "S_AUS_00082",
+      "university": "aus",
+      "term_index": 1,
+      "profile": {
+        "start_state_type": "mid_degree",
+        "major_track": "information_systems",
+        "gpa_band": "low",
+        "cold_start": false
+      },
+      "n_passed": 4,
+      "recommended_next_term": [
+        "AUS_STA_201",
+        "AUS_ACC_202",
+        "AUS_ECO_202",
+        "AUS_ECO_201"
+      ],
+      "actual_next_term": [
+        "AUS_STA_201",
+        "AUS_ISA_201",
+        "AUS_ACC_202",
+        "AUS_MKT_201"
+      ],
+      "top_recommendation": "AUS_STA_201",
+      "graph_path_for_top": {
+        "course": "AUS_STA_201",
+        "prerequisites": [],
+        "prerequisites_satisfied_by_history": [],
+        "unlocks_downstream": [
+          "AUS_ECO_351",
+          "AUS_ECO_452",
+          "AUS_FIN_201",
+          "AUS_ISA_377",
+          "AUS_ISA_388",
+          "AUS_MKT_302",
+          "AUS_STA_233",
+          "AUS_STA_301"
+        ],
+        "centrality": 36,
+        "blocking_factor": 0
+      },
+      "masked_out_examples": [
+        {
+          "course": "AUS_ACC_301",
+          "blocked_reason": "unmet prerequisite",
+          "needs_one_of": [
+            "AUS_ACC_202"
+          ]
+        },
+        {
+          "course": "AUS_ACC_302",
+          "blocked_reason": "unmet prerequisite",
+          "needs_one_of": [
+            "AUS_ACC_301"
+          ]
+        }
+      ]
+    },
+    {
+      "student_id": "S_UNC_00004",
+      "university": "unc",
+      "term_index": 1,
+      "profile": {
+        "start_state_type": "transfer",
+        "major_track": "policy",
+        "gpa_band": "high",
+        "cold_start": false
+      },
+      "n_passed": 4,
+      "recommended_next_term": [
+        "UNC_ECON_410",
+        "UNC_ECON_400",
+        "UNC_COMP_110",
+        "UNC_ECON_370"
+      ],
+      "actual_next_term": [
+        "UNC_ECON_410",
+        "UNC_ECON_400",
+        "UNC_COMP_116",
+        "UNC_ECON_89"
+      ],
+      "top_recommendation": "UNC_ECON_410",
+      "graph_path_for_top": {
+        "course": "UNC_ECON_410",
+        "prerequisites": [
+          "UNC_ECON_101",
+          "UNC_MATH_231"
+        ],
+        "prerequisites_satisfied_by_history": [
+          "UNC_ECON_101",
+          "UNC_MATH_231"
+        ],
+        "unlocks_downstream": [
+          "UNC_ECON_290",
+          "UNC_ECON_292",
+          "UNC_ECON_345",
+          "UNC_ECON_380",
+          "UNC_ECON_411",
+          "UNC_ECON_415",
+          "UNC_ECON_416",
+          "UNC_ECON_420"
+        ],
+        "centrality": 37,
+        "blocking_factor": 6
+      },
+      "masked_out_examples": [
+        {
+          "course": "UNC_ECON_193",
+          "blocked_reason": "unmet prerequisite",
+          "needs_one_of": [
+            "UNC_ECON_125"
+          ]
+        },
+        {
+          "course": "UNC_ECON_290",
+          "blocked_reason": "unmet prerequisite",
+          "needs_one_of": [
+            "UNC_ECON_400"
+          ]
+        }
+      ]
+    }
+  ]
+}

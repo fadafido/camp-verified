@@ -1,0 +1,207 @@
+{
+  "institution": "unc",
+  "programme": "Economics, BS",
+  "source_url": "https://catalog.unc.edu/undergraduate/programs-study/economics-major-bs/",
+  "referenced_course_codes": [
+    "COMP 110",
+    "COMP 116",
+    "COMP 283",
+    "ECON 101",
+    "ECON 384",
+    "ECON 400",
+    "ECON 410",
+    "ECON 420",
+    "ECON 470",
+    "ECON 493",
+    "ECON 698",
+    "MATH 231",
+    "MATH 232",
+    "MATH 233",
+    "MATH 235",
+    "MATH 347",
+    "MATH 381",
+    "STOR 415",
+    "STOR 435",
+    "STOR 535"
+  ],
+  "requirement_rows": [
+    {
+      "row_text": "Code Title Hours",
+      "codes": [],
+      "hours": "",
+      "is_area_header": false
+    },
+    {
+      "row_text": "Gateway Requirement",
+      "codes": [],
+      "hours": "",
+      "is_area_header": true
+    },
+    {
+      "row_text": "ECON 101 Introduction to Economics (with a grade of C or better) H, F 4",
+      "codes": [
+        "ECON 101"
+      ],
+      "hours": "4",
+      "is_area_header": false
+    },
+    {
+      "row_text": "Core Requirements",
+      "codes": [],
+      "hours": "",
+      "is_area_header": true
+    },
+    {
+      "row_text": "ECON 400 Introduction to Data Science and Econometrics (with a grade of C or better) H 4",
+      "codes": [
+        "ECON 400"
+      ],
+      "hours": "4",
+      "is_area_header": false
+    },
+    {
+      "row_text": "ECON 410 Intermediate Microeconomics (with a grade of C or better) H 4",
+      "codes": [
+        "ECON 410"
+      ],
+      "hours": "4",
+      "is_area_header": false
+    },
+    {
+      "row_text": "ECON 420 Intermediate Macroeconomics H 3",
+      "codes": [
+        "ECON 420"
+      ],
+      "hours": "3",
+      "is_area_header": false
+    },
+    {
+      "row_text": "ECON 470 Econometrics H 3",
+      "codes": [
+        "ECON 470"
+      ],
+      "hours": "3",
+      "is_area_header": false
+    },
+    {
+      "row_text": "Five ECON courses at the 400, 500, or 600 level, with at least two numbered 500 or higher 1, 3 15",
+      "codes": [],
+      "hours": "15",
+      "is_area_header": false
+    },
+    {
+      "row_text": "Additional Requirements",
+      "codes": [],
+      "hours": "",
+      "is_area_header": true
+    },
+    {
+      "row_text": "MATH 231 Calculus of Functions of One Variable I 2, H, F 4",
+      "codes": [
+        "MATH 231"
+      ],
+      "hours": "4",
+      "is_area_header": false
+    },
+    {
+      "row_text": "MATH 232 Calculus of Functions of One Variable II H, F 4",
+      "codes": [
+        "MATH 232"
+      ],
+      "hours": "4",
+      "is_area_header": false
+    },
+    {
+      "row_text": "MATH 233 Calculus of Functions of Several Variables H, F 4",
+      "codes": [
+        "MATH 233"
+      ],
+      "hours": "4",
+      "is_area_header": false
+    },
+    {
+      "row_text": "or MATH 235 Mathematics for Data Science",
+      "codes": [
+        "MATH 235"
+      ],
+      "hours": "",
+      "is_area_header": false
+    },
+    {
+      "row_text": "Select two of the following: 6",
+      "codes": [],
+      "hours": "6",
+      "is_area_header": false
+    },
+    {
+      "row_text": "COMP 110 Introduction to Programming H",
+      "codes": [
+        "COMP 110"
+      ],
+      "hours": "",
+      "is_area_header": false
+    },
+    {
+      "row_text": "or COMP 116 Introduction to Scientific Programming",
+      "codes": [
+        "COMP 116"
+      ],
+      "hours": "",
+      "is_area_header": false
+    },
+    {
+      "row_text": "MATH 347 Linear Algebra for Applications F",
+      "codes": [
+        "MATH 347"
+      ],
+      "hours": "",
+      "is_area_header": false
+    },
+    {
+      "row_text": "MATH 381 Discrete Mathematics H",
+      "codes": [
+        "MATH 381"
+      ],
+      "hours": "",
+      "is_area_header": false
+    },
+    {
+      "row_text": "or COMP 283 Discrete Structures",
+      "codes": [
+        "COMP 283"
+      ],
+      "hours": "",
+      "is_area_header": false
+    },
+    {
+      "row_text": "STOR 415 Introduction to Optimization H",
+      "codes": [
+        "STOR 415"
+      ],
+      "hours": "",
+      "is_area_header": false
+    },
+    {
+      "row_text": "STOR 435 Introduction to Probability H",
+      "codes": [
+        "STOR 435"
+      ],
+      "hours": "",
+      "is_area_header": false
+    },
+    {
+      "row_text": "or STOR 535 Probability for Data Science",
+      "codes": [
+        "STOR 535"
+      ],
+      "hours": "",
+      "is_area_header": false
+    },
+    {
+      "row_text": "Total Hours 51",
+      "codes": [],
+      "hours": "51",
+      "is_area_header": false
+    }
+  ]
+}

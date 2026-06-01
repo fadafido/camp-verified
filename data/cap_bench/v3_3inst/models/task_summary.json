@@ -1,0 +1,35 @@
+{
+  "vocab_size": 262,
+  "splits": {
+    "train": {
+      "n_samples": 30560,
+      "mean_target_set_size": 3.7058,
+      "std_target_set_size": 1.3188,
+      "per_university": {
+        "aus": 10268,
+        "khalifa": 10402,
+        "unc": 9890
+      }
+    },
+    "val": {
+      "n_samples": 6417,
+      "mean_target_set_size": 3.7561,
+      "std_target_set_size": 1.3367,
+      "per_university": {
+        "aus": 2104,
+        "khalifa": 2199,
+        "unc": 2114
+      }
+    },
+    "test": {
+      "n_samples": 6606,
+      "mean_target_set_size": 3.7047,
+      "std_target_set_size": 1.304,
+      "per_university": {
+        "aus": 2137,
+        "khalifa": 2204,
+        "unc": 2265
+      }
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "model": "deep_nn",
+  "hyperparameters": {
+    "architecture": "MLP [in -> 256 -> 128 -> 81], ReLU, dropout 0.3",
+    "loss": "BCEWithLogits (multi-label)",
+    "optimizer": "Adam",
+    "lr": 0.001,
+    "batch_size": 256,
+    "max_epochs": 50,
+    "early_stopping_patience": 7,
+    "seed": 42,
+    "epochs_trained": 50,
+    "best_val_loss": 0.030043
+  },
+  "n_test_samples": 6606,
+  "ranking_metrics": {
+    "Recall@1": 0.244349,
+    "Precision@1": 0.808962,
+    "NDCG@1": 0.808962,
+    "MAP@1": 0.808962,
+    "HitRatio@1": 0.808962,
+    "Recall@3": 0.563884,
+    "Precision@3": 0.672621,
+    "NDCG@3": 0.749724,
+    "MAP@3": 0.697068,
+    "HitRatio@3": 0.920375,
+    "Recall@5": 0.704506,
+    "Precision@5": 0.517318,
+    "NDCG@5": 0.721652,
+    "MAP@5": 0.633736,
+    "HitRatio@5": 0.962307,
+    "Recall@10": 0.815842,
+    "Precision@10": 0.301272,
+    "NDCG@10": 0.774549,
+    "MAP@10": 0.678629,
+    "HitRatio@10": 0.982137
+  },
+  "ndcg10_by_university": {
+    "aus": 0.756382,
+    "khalifa": 0.80759,
+    "unc": 0.75954
+  },
+  "classification_metrics": {
+    "accuracy_micro": 0.990379,
+    "accuracy_macro": 0.990379,
+    "precision_micro": 0.756459,
+    "precision_macro": 0.428073,
+    "recall_micro": 0.471377,
+    "recall_macro": 0.28122,
+    "f1_micro": 0.580822,
+    "f1_macro": 0.317931,
+    "roc_auc_micro": 0.98359,
+    "roc_auc_macro": 0.954612,
+    "roc_auc_macro_n_courses": 262
+  },
+  "prereq_violation_rate_topk": 0.046809,
+  "prereq_violation_topk_k": 10,
+  "total_prereq_violations": 3092,
+  "total_recommended": 66056,
+  "graduation_compliance": 0.335049,
+  "pathway_feasibility": 0.953184
+}

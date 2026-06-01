@@ -1,0 +1,59 @@
+{
+  "model": "random_forest",
+  "hyperparameters": {
+    "model": "RandomForestClassifier (multi-output multilabel)",
+    "n_estimators": 200,
+    "max_depth": null,
+    "min_samples_leaf": 2,
+    "random_state": 42,
+    "n_jobs": -1,
+    "note": "Multi-output multilabel (81 binary heads); ranks by per-course probability."
+  },
+  "n_test_samples": 6606,
+  "ranking_metrics": {
+    "Recall@1": 0.21431,
+    "Precision@1": 0.747351,
+    "NDCG@1": 0.747351,
+    "MAP@1": 0.747351,
+    "HitRatio@1": 0.747351,
+    "Recall@3": 0.516916,
+    "Precision@3": 0.631194,
+    "NDCG@3": 0.693917,
+    "MAP@3": 0.636564,
+    "HitRatio@3": 0.885407,
+    "Recall@5": 0.661326,
+    "Precision@5": 0.49122,
+    "NDCG@5": 0.66998,
+    "MAP@5": 0.576568,
+    "HitRatio@5": 0.935665,
+    "Recall@10": 0.773236,
+    "Precision@10": 0.287799,
+    "NDCG@10": 0.72254,
+    "MAP@10": 0.61852,
+    "HitRatio@10": 0.967302
+  },
+  "ndcg10_by_university": {
+    "aus": 0.757955,
+    "khalifa": 0.69324,
+    "unc": 0.717637
+  },
+  "classification_metrics": {
+    "accuracy_micro": 0.988915,
+    "accuracy_macro": 0.988915,
+    "precision_micro": 0.826581,
+    "precision_macro": 0.419894,
+    "recall_micro": 0.273444,
+    "recall_macro": 0.161512,
+    "f1_micro": 0.410943,
+    "f1_macro": 0.209054,
+    "roc_auc_micro": 0.975347,
+    "roc_auc_macro": 0.930405,
+    "roc_auc_macro_n_courses": 262
+  },
+  "prereq_violation_rate_topk": 0.141198,
+  "prereq_violation_topk_k": 10,
+  "total_prereq_violations": 9327,
+  "total_recommended": 66056,
+  "graduation_compliance": 0.325512,
+  "pathway_feasibility": 0.8588
+}

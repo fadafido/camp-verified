@@ -1,0 +1,129 @@
+{
+  "n_test_samples": 6606,
+  "seeds": [
+    42,
+    123,
+    2024,
+    7,
+    99
+  ],
+  "seed_timesteps": 100000,
+  "note": "5-seed CAMP stability uses 100k steps/inst (vs 200k finalised) for CPU budget; this stability mean is DISTINCT from the 200k finalised CAMP-full NDCG@10 (0.591). CF and MF are deterministic (no training randomness). Significance tests are per-sample paired (n=n_test) on the finalised models.",
+  "camp_stability_over_seeds": {
+    "NDCG@10": {
+      "mean": 0.568322,
+      "std": 0.008212,
+      "per_seed": [
+        0.570699,
+        0.568148,
+        0.553632,
+        0.570218,
+        0.578912
+      ]
+    },
+    "violation_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "graduation_compliance": {
+      "mean": 0.36159,
+      "std": 0.008933,
+      "per_seed": [
+        0.351902,
+        0.367746,
+        0.350035,
+        0.36598,
+        0.372288
+      ]
+    },
+    "pathway_feasibility": {
+      "mean": 1.0,
+      "std": 0.0,
+      "per_seed": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "baseline_ndcg10_over_seeds": {
+    "random_forest": {
+      "mean": 0.722424,
+      "std": 0.000278,
+      "per_seed": [
+        0.72254,
+        0.722583,
+        0.721874,
+        0.722628,
+        0.722496
+      ]
+    },
+    "deep_nn": {
+      "mean": 0.773869,
+      "std": 0.000827,
+      "per_seed": [
+        0.774549,
+        0.774746,
+        0.772634,
+        0.773154,
+        0.774264
+      ]
+    }
+  },
+  "camp_violation_rate_variance": 0.0,
+  "significance_per_sample_ndcg10": {
+    "camp_vs_collaborative_filtering": {
+      "camp_mean_ndcg10": 0.590506,
+      "other_mean_ndcg10": 0.540299,
+      "paired_t_stat": 15.85,
+      "paired_t_p": 1.4720224612410471e-55,
+      "wilcoxon_stat": 6344204.5,
+      "wilcoxon_p": 3.797181395755262e-60
+    },
+    "camp_vs_matrix_factorisation": {
+      "camp_mean_ndcg10": 0.590506,
+      "other_mean_ndcg10": 0.520557,
+      "paired_t_stat": 21.3233,
+      "paired_t_p": 1.2676588828206264e-97,
+      "wilcoxon_stat": 5996834.5,
+      "wilcoxon_p": 1.8298669698283134e-103
+    },
+    "camp_vs_random_forest": {
+      "camp_mean_ndcg10": 0.590506,
+      "other_mean_ndcg10": 0.72254,
+      "paired_t_stat": -33.8705,
+      "paired_t_p": 5.116893031555134e-232,
+      "wilcoxon_stat": 4423158.0,
+      "wilcoxon_p": 8.464020226104034e-236
+    },
+    "camp_vs_deep_nn": {
+      "camp_mean_ndcg10": 0.590506,
+      "other_mean_ndcg10": 0.774549,
+      "paired_t_stat": -56.4608,
+      "paired_t_p": 0.0,
+      "wilcoxon_stat": 1949049.0,
+      "wilcoxon_p": 0.0
+    },
+    "camp_vs_pure_gnn": {
+      "camp_mean_ndcg10": 0.590506,
+      "other_mean_ndcg10": 0.143449,
+      "paired_t_stat": 98.703,
+      "paired_t_p": 0.0,
+      "wilcoxon_stat": 825314.0,
+      "wilcoxon_p": 0.0
+    }
+  },
+  "anova_six_models": {
+    "F": 4610.4194,
+    "p": 0.0
+  }
+}

@@ -1,0 +1,28 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+build/
+dist/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Paper build artefacts (Node) + rendered preview (regenerate from the .docx)
+paper/node_modules/
+paper/package-lock.json
+paper/package.json
+paper/CAMP_A2_paper.pdf

@@ -1,0 +1,315 @@
+{
+  "description": "Does CAMP personalise on academic state? Top-5 next-term recommended set for genuinely-different mid-trajectory test students (real warm-start states; NOT from-scratch). Read-out = camp._camp_scores (the evaluation read-out).",
+  "topk": 5,
+  "per_institution": {
+    "khalifa": {
+      "n_students_probed": 5,
+      "n_distinct_plans": 5,
+      "students": [
+        {
+          "student_id": "S_KHALIFA_01066",
+          "term_index": 1,
+          "n_passed": 1,
+          "credits_completed": 4,
+          "credits_fraction": 0.031,
+          "gpa": 1.214,
+          "n_unmet_required_groups": 3,
+          "recommended_next_term_set": [
+            "KHAL_CHEM_115",
+            "KHAL_COSC_011",
+            "KHAL_COSC_114",
+            "KHAL_MATH_112",
+            "KHAL_PHYS_121"
+          ],
+          "n_recommended_required": 2,
+          "n_recommended_toward_unmet_requirement": 5,
+          "n_recommended_elective": 3
+        },
+        {
+          "student_id": "S_KHALIFA_00502",
+          "term_index": 3,
+          "n_passed": 10,
+          "credits_completed": 37,
+          "credits_fraction": 0.285,
+          "gpa": 3.16,
+          "n_unmet_required_groups": 3,
+          "recommended_next_term_set": [
+            "KHAL_COSC_201",
+            "KHAL_COSC_202",
+            "KHAL_COSC_395",
+            "KHAL_MATH_204",
+            "KHAL_MATH_243"
+          ],
+          "n_recommended_required": 3,
+          "n_recommended_toward_unmet_requirement": 5,
+          "n_recommended_elective": 2
+        },
+        {
+          "student_id": "S_KHALIFA_00502",
+          "term_index": 6,
+          "n_passed": 20,
+          "credits_completed": 67,
+          "credits_fraction": 0.515,
+          "gpa": 3.088,
+          "n_unmet_required_groups": 3,
+          "recommended_next_term_set": [
+            "KHAL_COSC_410",
+            "KHAL_COSC_438",
+            "KHAL_COSC_454",
+            "KHAL_COSC_460",
+            "KHAL_MATH_204"
+          ],
+          "n_recommended_required": 2,
+          "n_recommended_toward_unmet_requirement": 5,
+          "n_recommended_elective": 3
+        },
+        {
+          "student_id": "S_KHALIFA_00999",
+          "term_index": 12,
+          "n_passed": 31,
+          "credits_completed": 95,
+          "credits_fraction": 0.731,
+          "gpa": 3.425,
+          "n_unmet_required_groups": 3,
+          "recommended_next_term_set": [
+            "KHAL_CCEN_356",
+            "KHAL_COSC_336",
+            "KHAL_COSC_340",
+            "KHAL_COSC_462",
+            "KHAL_MATH_204"
+          ],
+          "n_recommended_required": 4,
+          "n_recommended_toward_unmet_requirement": 5,
+          "n_recommended_elective": 1
+        },
+        {
+          "student_id": "S_KHALIFA_01031",
+          "term_index": 15,
+          "n_passed": 51,
+          "credits_completed": 159,
+          "credits_fraction": 1.223,
+          "gpa": 3.012,
+          "n_unmet_required_groups": 1,
+          "recommended_next_term_set": [
+            "KHAL_COSC_412",
+            "KHAL_COSC_460",
+            "KHAL_COSC_491",
+            "KHAL_COSC_496",
+            "KHAL_COSC_497"
+          ],
+          "n_recommended_required": 1,
+          "n_recommended_toward_unmet_requirement": 1,
+          "n_recommended_elective": 4
+        }
+      ],
+      "qualitative_note": "5/5 probed states received DISTINCT recommended sets. Earlier-trajectory students (<40% credits) are steered toward outstanding-requirement courses (mean 5.0 of 5 picks count toward an unmet required group). Near-graduates (>=75% credits) shift toward electives (mean 4.0 of 5 picks are non-required). Recommendations track academic state.",
+      "personalises_on_academic_state": true
+    },
+    "aus": {
+      "n_students_probed": 5,
+      "n_distinct_plans": 5,
+      "students": [
+        {
+          "student_id": "S_AUS_00064",
+          "term_index": 1,
+          "n_passed": 2,
+          "credits_completed": 6,
+          "credits_fraction": 0.05,
+          "gpa": 4.0,
+          "n_unmet_required_groups": 3,
+          "recommended_next_term_set": [
+            "AUS_ACC_202",
+            "AUS_ECO_202",
+            "AUS_QBA_201",
+            "AUS_STA_201",
+            "AUS_STA_202"
+          ],
+          "n_recommended_required": 5,
+          "n_recommended_toward_unmet_requirement": 5,
+          "n_recommended_elective": 0
+        },
+        {
+          "student_id": "S_AUS_00962",
+          "term_index": 6,
+          "n_passed": 11,
+          "credits_completed": 33,
+          "credits_fraction": 0.275,
+          "gpa": 3.359,
+          "n_unmet_required_groups": 3,
+          "recommended_next_term_set": [
+            "AUS_BLW_301",
+            "AUS_FIN_201",
+            "AUS_ISA_303",
+            "AUS_ISA_321",
+            "AUS_MGT_201"
+          ],
+          "n_recommended_required": 3,
+          "n_recommended_toward_unmet_requirement": 5,
+          "n_recommended_elective": 2
+        },
+        {
+          "student_id": "S_AUS_00412",
+          "term_index": 8,
+          "n_passed": 21,
+          "credits_completed": 63,
+          "credits_fraction": 0.525,
+          "gpa": 3.452,
+          "n_unmet_required_groups": 3,
+          "recommended_next_term_set": [
+            "AUS_ACC_497",
+            "AUS_FIN_350",
+            "AUS_ISA_201",
+            "AUS_ISA_303",
+            "AUS_MGT_301"
+          ],
+          "n_recommended_required": 3,
+          "n_recommended_toward_unmet_requirement": 5,
+          "n_recommended_elective": 2
+        },
+        {
+          "student_id": "S_AUS_01372",
+          "term_index": 7,
+          "n_passed": 30,
+          "credits_completed": 90,
+          "credits_fraction": 0.75,
+          "gpa": 2.746,
+          "n_unmet_required_groups": 2,
+          "recommended_next_term_set": [
+            "AUS_ACC_302",
+            "AUS_COE_420",
+            "AUS_FIN_320",
+            "AUS_MGT_301",
+            "AUS_MKT_301"
+          ],
+          "n_recommended_required": 5,
+          "n_recommended_toward_unmet_requirement": 5,
+          "n_recommended_elective": 0
+        },
+        {
+          "student_id": "S_AUS_00315",
+          "term_index": 11,
+          "n_passed": 47,
+          "credits_completed": 141,
+          "credits_fraction": 1.175,
+          "gpa": 2.265,
+          "n_unmet_required_groups": 1,
+          "recommended_next_term_set": [
+            "AUS_FIN_402",
+            "AUS_FIN_430",
+            "AUS_FIN_450",
+            "AUS_MGT_302",
+            "AUS_MGT_497"
+          ],
+          "n_recommended_required": 1,
+          "n_recommended_toward_unmet_requirement": 1,
+          "n_recommended_elective": 4
+        }
+      ],
+      "qualitative_note": "5/5 probed states received DISTINCT recommended sets. Earlier-trajectory students (<40% credits) are steered toward outstanding-requirement courses (mean 5.0 of 5 picks count toward an unmet required group). Near-graduates (>=75% credits) shift toward electives (mean 2.0 of 5 picks are non-required). Recommendations track academic state.",
+      "personalises_on_academic_state": true
+    },
+    "unc": {
+      "n_students_probed": 5,
+      "n_distinct_plans": 5,
+      "students": [
+        {
+          "student_id": "S_UNC_01314",
+          "term_index": 1,
+          "n_passed": 1,
+          "credits_completed": 3,
+          "credits_fraction": 0.025,
+          "gpa": 3.754,
+          "n_unmet_required_groups": 3,
+          "recommended_next_term_set": [
+            "UNC_ECON_101",
+            "UNC_ECON_111",
+            "UNC_ECON_125",
+            "UNC_ECON_89",
+            "UNC_MATH_231"
+          ],
+          "n_recommended_required": 3,
+          "n_recommended_toward_unmet_requirement": 5,
+          "n_recommended_elective": 2
+        },
+        {
+          "student_id": "S_UNC_01455",
+          "term_index": 5,
+          "n_passed": 11,
+          "credits_completed": 34,
+          "credits_fraction": 0.283,
+          "gpa": 3.01,
+          "n_unmet_required_groups": 3,
+          "recommended_next_term_set": [
+            "UNC_ECON_293",
+            "UNC_ECON_436",
+            "UNC_ECON_57H",
+            "UNC_MATH_233",
+            "UNC_MATH_235"
+          ],
+          "n_recommended_required": 2,
+          "n_recommended_toward_unmet_requirement": 5,
+          "n_recommended_elective": 3
+        },
+        {
+          "student_id": "S_UNC_00396",
+          "term_index": 5,
+          "n_passed": 19,
+          "credits_completed": 62,
+          "credits_fraction": 0.517,
+          "gpa": 2.598,
+          "n_unmet_required_groups": 3,
+          "recommended_next_term_set": [
+            "UNC_ECON_411",
+            "UNC_ECON_465",
+            "UNC_ECON_480",
+            "UNC_MATH_347",
+            "UNC_MATH_381"
+          ],
+          "n_recommended_required": 2,
+          "n_recommended_toward_unmet_requirement": 5,
+          "n_recommended_elective": 3
+        },
+        {
+          "student_id": "S_UNC_00217",
+          "term_index": 13,
+          "n_passed": 28,
+          "credits_completed": 88,
+          "credits_fraction": 0.733,
+          "gpa": 3.149,
+          "n_unmet_required_groups": 3,
+          "recommended_next_term_set": [
+            "UNC_ECON_290",
+            "UNC_ECON_327",
+            "UNC_ECON_436",
+            "UNC_ECON_493",
+            "UNC_MATH_233"
+          ],
+          "n_recommended_required": 3,
+          "n_recommended_toward_unmet_requirement": 5,
+          "n_recommended_elective": 2
+        },
+        {
+          "student_id": "S_UNC_00687",
+          "term_index": 13,
+          "n_passed": 53,
+          "credits_completed": 158,
+          "credits_fraction": 1.317,
+          "gpa": 2.299,
+          "n_unmet_required_groups": 1,
+          "recommended_next_term_set": [
+            "UNC_ECON_327",
+            "UNC_ECON_362",
+            "UNC_ECON_486",
+            "UNC_ECON_495",
+            "UNC_ECON_56"
+          ],
+          "n_recommended_required": 1,
+          "n_recommended_toward_unmet_requirement": 1,
+          "n_recommended_elective": 4
+        }
+      ],
+      "qualitative_note": "5/5 probed states received DISTINCT recommended sets. Earlier-trajectory students (<40% credits) are steered toward outstanding-requirement courses (mean 5.0 of 5 picks count toward an unmet required group). Near-graduates (>=75% credits) shift toward electives (mean 4.0 of 5 picks are non-required). Recommendations track academic state.",
+      "personalises_on_academic_state": true
+    }
+  }
+}
