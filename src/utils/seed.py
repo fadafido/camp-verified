@@ -1,8 +1,8 @@
 """Global seeding utility for reproducibility.
 
 Call ``set_seed(42)`` at the top of every script and at the top of every
-notebook cell that introduces randomness. The fixed seed is project-wide
-(handbook §3 Conventions).
+notebook cell that introduces randomness. The fixed seed is a project-wide
+convention.
 """
 
 from __future__ import annotations

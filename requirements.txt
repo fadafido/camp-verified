@@ -12,8 +12,8 @@ lxml>=4.9,<6.0
 tqdm>=4.65,<5.0
 jupyter>=1.0,<2.0
 ipykernel>=6.25,<7.0
-# PyTorch (CPU build) and PyTorch Geometric are installed separately.
-# See docs/AI503_A2_CAMP_Handbook.md §8 Phase 0 for the install commands.
+# PyTorch (CPU build) and PyTorch Geometric are installed separately — install the
+# CPU PyTorch wheel for your platform, then run `pip install torch-geometric`.
 # XGBoost (==2.1.4, CPU) is installed separately — it needs the OpenMP runtime
 # (brew install libomp) and DYLD_LIBRARY_PATH="/opt/homebrew/opt/libomp/lib:..."
 # set before launch so libomp.dylib resolves at import. Used only by the

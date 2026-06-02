@@ -137,7 +137,7 @@ def evaluate_model(
 ) -> dict[str, Any]:
     """Score a model's per-sample course scores through the full harness.
 
-    ``raw_scores`` is an ``(n_samples, 493)`` array in [0, 1]. For each sample,
+    ``raw_scores`` is an ``(n_samples, 262)`` array in [0, 1]. For each sample,
     courses already passed and **courses from the other institution** are removed
     from candidacy (institution-masking). When ``eligible_mask`` is True (CAMP),
     prerequisite-ineligible courses are *also* removed — so CAMP can only ever
@@ -232,7 +232,7 @@ def passed_matrix(students: list[dict[str, Any]]) -> np.ndarray:
 
 
 def history_vectors(samples: list[dict[str, Any]]) -> tuple[np.ndarray, np.ndarray]:
-    """Per-sample passed multi-hot (81) and per-course mean grade (81)."""
+    """Per-sample passed multi-hot (262) and per-course mean grade (262)."""
     multihot = np.zeros((len(samples), N_COURSES), dtype=float)
     grades = np.zeros((len(samples), N_COURSES), dtype=float)
     for i, s in enumerate(samples):

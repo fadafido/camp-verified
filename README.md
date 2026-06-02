@@ -93,6 +93,7 @@ verify every phase                           →  src/models/verify_phased.py
 ```
 camp/
 ├── README.md
+├── LICENSE                       MIT licence
 ├── requirements.txt
 ├── src/
 │   ├── constraint_engine/      prerequisite DAG + constraint engine (the mask) + tests
@@ -127,4 +128,4 @@ course-catalogue structures are derived from the three universities' public cata
 
 ---
 
-*Released for academic review (AI503 Assignment 2). No licence file is included.*
+*Released for academic review (AI503 Assignment 2). Licensed under the MIT Licence — see [`LICENSE`](LICENSE).*
